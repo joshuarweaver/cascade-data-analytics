@@ -1,0 +1,1315 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-data-analytics",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "data_analytics",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "yvictor-polars-backtest-extension",
+      "source": {
+        "source": "github",
+        "repo": "Yvictor/polars_backtest_extension"
+      },
+      "description": "Blazingly fast portfolio backtesting engine built on Polars. High-performance financial analysis for quantitative strategy validation.",
+      "category": "data_analytics",
+      "tags": [
+        "quantitative-finance",
+        "backtesting",
+        "data-analysis",
+        "portfolio",
+        "polars",
+        "finance",
+        "performance"
+      ]
+    },
+    {
+      "name": "mims-harvard-tooluniverse",
+      "source": {
+        "source": "github",
+        "repo": "mims-harvard/tooluniverse"
+      },
+      "description": "Tool for retrieving and analyzing biological or sequential data from ToolUniverse.",
+      "category": "data_analytics",
+      "tags": [
+        "sequence-analysis",
+        "data-retrieval",
+        "bioinformatics",
+        "sequence",
+        "retrieval",
+        "data-analysis"
+      ]
+    },
+    {
+      "name": "cryptoquantofficial-cryptoquant-skills",
+      "source": {
+        "source": "github",
+        "repo": "CryptoQuantOfficial/cryptoquant-skills"
+      },
+      "description": "On-chain analytics plugins for Claude enabling blockchain data analysis and crypto market insights.",
+      "category": "data_analytics",
+      "tags": [
+        "analytics",
+        "blockchain",
+        "finance",
+        "crypto",
+        "on-chain data",
+        "market"
+      ]
+    },
+    {
+      "name": "nathanonn-claude-skill-build-insights-logger",
+      "source": {
+        "source": "github",
+        "repo": "nathanonn/claude-skill-build-insights-logger"
+      },
+      "description": "Logging and analytics plugin for tracking Claude Code build processes and development insights.",
+      "category": "data_analytics",
+      "tags": [
+        "analytics",
+        "logging",
+        "build-monitoring",
+        "build-tracking",
+        "insights",
+        "monitoring"
+      ]
+    },
+    {
+      "name": "borghei-claude-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "borghei/claude-skills"
+      },
+      "description": "Data analysis and business intelligence skill for dashboards, metrics, and strategic insights. Supports data-driven decision-making.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "business-intel",
+        "reporting",
+        "business-intelligence",
+        "analytics",
+        "dashboards",
+        "metrics"
+      ]
+    },
+    {
+      "name": "cn-dataworks-pbi-squire-plugin",
+      "source": {
+        "source": "github",
+        "repo": "cn-dataworks/pbi-squire-plugin"
+      },
+      "description": "Agentic workflow for Power BI integration and business intelligence automation in Claude Code.",
+      "category": "data_analytics",
+      "tags": [
+        "bi-integration",
+        "data-analytics",
+        "workflow-automation",
+        "power-bi",
+        "business-intelligence",
+        "analytics",
+        "automation",
+        "workflow"
+      ]
+    },
+    {
+      "name": "pymc-labs-causalpy",
+      "source": {
+        "source": "github",
+        "repo": "pymc-labs/CausalPy"
+      },
+      "description": "Access built-in example datasets from CausalPy library for demonstrating causal inference techniques and reproducible analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "causal-inference",
+        "datasets",
+        "data-science",
+        "causalpy",
+        "causal inference",
+        "examples",
+        "data"
+      ]
+    },
+    {
+      "name": "sgcarstrends-sgcarstrends",
+      "source": {
+        "source": "github",
+        "repo": "sgcarstrends/sgcarstrends"
+      },
+      "description": "Creates interactive data visualizations for automotive registration and pricing data using Recharts components.",
+      "category": "data_analytics",
+      "tags": [
+        "data-visualization",
+        "charting",
+        "ui-components",
+        "charts",
+        "recharts",
+        "visualization",
+        "data",
+        "interactive",
+        "graphs"
+      ]
+    },
+    {
+      "name": "clickhouse-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "clickhouse/agent-skills"
+      },
+      "description": "Agent skills for implementing ClickHouse analytics and data warehouse best practices.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "clickhouse",
+        "optimization",
+        "analytics",
+        "data-warehouse",
+        "best-practices",
+        "agent"
+      ]
+    },
+    {
+      "name": "luxsolari-claude-trip-computer",
+      "source": {
+        "source": "github",
+        "repo": "luxsolari/claude-trip-computer"
+      },
+      "description": "Real-time cost tracking and advanced analytics dashboard for Claude Code sessions to monitor spending and performance.",
+      "category": "data_analytics",
+      "tags": [
+        "cost-analytics",
+        "performance-monitoring",
+        "billing-tools",
+        "cost-tracking",
+        "analytics",
+        "monitoring",
+        "performance",
+        "billing"
+      ]
+    },
+    {
+      "name": "coinpaprika-claude-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "coinpaprika/claude-marketplace"
+      },
+      "description": "Official CoinPaprika plugins providing free crypto market data and DeFi analytics with 29+ MCP tools, no API key required.",
+      "category": "data_analytics",
+      "tags": [
+        "financial-data",
+        "crypto",
+        "analytics",
+        "market-data",
+        "defi",
+        "coinpaprika"
+      ]
+    },
+    {
+      "name": "coffeefuelbump-csv-data-summarizer-claude-skill",
+      "source": {
+        "source": "github",
+        "repo": "coffeefuelbump/csv-data-summarizer-claude-skill"
+      },
+      "description": "Claude skill for analyzing and summarizing CSV data, extracting insights from tabular datasets.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analysis",
+        "csv-processing",
+        "summarization",
+        "csv",
+        "data",
+        "analysis",
+        "insights"
+      ]
+    },
+    {
+      "name": "cdcore09-holoviz-claude",
+      "source": {
+        "source": "github",
+        "repo": "cdcore09/holoviz-claude"
+      },
+      "description": "Expert AI agents for interactive data visualization and dashboard creation using the HoloViz ecosystem.",
+      "category": "data_analytics",
+      "tags": [
+        "data-visualization",
+        "dashboard-creation",
+        "analytics-tools",
+        "visualization",
+        "dashboards",
+        "holoviz",
+        "data",
+        "interactive"
+      ]
+    },
+    {
+      "name": "mckinsey-vizro",
+      "source": {
+        "source": "github",
+        "repo": "mckinsey/vizro"
+      },
+      "description": "Low-code toolkit by McKinsey for building professional data visualization applications and interactive dashboards.",
+      "category": "data_analytics",
+      "tags": [
+        "data-visualization",
+        "dashboard-builder",
+        "analytics-platform",
+        "visualization",
+        "low-code",
+        "dashboards",
+        "data-apps",
+        "analytics"
+      ]
+    },
+    {
+      "name": "ihistand-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "ihistand/claude-plugins"
+      },
+      "description": "Claude Code plugins for data engineering, business intelligence, and 3D printing workflow automation.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "automation",
+        "data-engineering",
+        "business-intelligence",
+        "analytics",
+        "3d-printing"
+      ]
+    },
+    {
+      "name": "astronomer-agents-10",
+      "source": {
+        "source": "github",
+        "repo": "astronomer/agents"
+      },
+      "description": "Astronomer agent skill that profiles and analyzes table statistics, data quality metrics, and schema information for data validation and monitoring.",
+      "category": "data_analytics",
+      "tags": [
+        "data-profiling",
+        "data-quality",
+        "astronomer-agent",
+        "table-analysis",
+        "schema-inspection",
+        "astronomer"
+      ]
+    },
+    {
+      "name": "ctdio-datadog-cli",
+      "source": {
+        "source": "github",
+        "repo": "ctdio/datadog-cl"
+      },
+      "description": "Datadog CLI integration enabling Claude agents to investigate and triage infrastructure issues.",
+      "category": "data_analytics",
+      "tags": [
+        "observability",
+        "monitoring",
+        "incident-response",
+        "datadog",
+        "cli",
+        "incident"
+      ]
+    },
+    {
+      "name": "leonardocouy-cc-datadog",
+      "source": {
+        "source": "github",
+        "repo": "leonardocouy/cc-datado"
+      },
+      "description": "Enables Claude Code to investigate production issues through Datadog: search logs, trace requests, build dashboards, and analyze errors.",
+      "category": "data_analytics",
+      "tags": [
+        "observability",
+        "production-support",
+        "log-analysis",
+        "datadog",
+        "logs",
+        "traces",
+        "monitoring"
+      ]
+    },
+    {
+      "name": "run-llama-llamaparse-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "run-llama/llamaparse-agent-skills"
+      },
+      "description": "Agent skills for document parsing and data extraction using LlamaParse technology.",
+      "category": "data_analytics",
+      "tags": [
+        "document-processing",
+        "data-extraction",
+        "parsing",
+        "document",
+        "extraction",
+        "llama",
+        "data"
+      ]
+    },
+    {
+      "name": "nibzard-2025-intro-swe",
+      "source": {
+        "source": "github",
+        "repo": "nibzard/2025-intro-swe"
+      },
+      "description": "Analyzes git activity, lab submissions, and project work for software engineering courses. Handles inconsistencies like multiple usernames and missing data in student rosters.",
+      "category": "data_analytics",
+      "tags": [
+        "education",
+        "analytics",
+        "git-integration",
+        "git-analytics",
+        "student-tracking",
+        "course-management",
+        "activity-analysis"
+      ]
+    },
+    {
+      "name": "elastic-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "elastic/agent-skills"
+      },
+      "description": "Agent skill for querying and analyzing data using Elasticsearch ES|QL query language. For data analysts and engineers searching Elasticsearch clusters.",
+      "category": "data_analytics",
+      "tags": [
+        "search-engine",
+        "data-analytics",
+        "query-language",
+        "elasticsearch",
+        "esql",
+        "search",
+        "analytics",
+        "queries"
+      ]
+    },
+    {
+      "name": "sentry-dev",
+      "source": {
+        "source": "github",
+        "repo": "sentry/dev"
+      },
+      "description": "Command-line interface for Sentry error tracking and release management integration.",
+      "category": "data_analytics",
+      "tags": [
+        "observability",
+        "error-tracking",
+        "devops",
+        "sentry",
+        "cli",
+        "monitoring",
+        "releases"
+      ]
+    },
+    {
+      "name": "posthog-posthog-for-claude",
+      "source": {
+        "source": "github",
+        "repo": "posthog/posthog-for-claude"
+      },
+      "description": "Analytics instrumentation skill for PostHog integration, enabling event tracking and user analytics in Claude-powered applications.",
+      "category": "data_analytics",
+      "tags": [
+        "analytics",
+        "instrumentation",
+        "event-tracking",
+        "posthog",
+        "events",
+        "tracking"
+      ]
+    },
+    {
+      "name": "daloopa-investing",
+      "source": {
+        "source": "github",
+        "repo": "daloopa/investin"
+      },
+      "description": "Automatically identifies acceleration and deceleration inflection points across financial metrics to spot critical momentum shifts in company performance.",
+      "category": "data_analytics",
+      "tags": [
+        "financial-analytics",
+        "data-analysis",
+        "investing",
+        "financial-analysis",
+        "metrics",
+        "inflection-points",
+        "trend-detection"
+      ]
+    },
+    {
+      "name": "gracefullight-stock-checker-1",
+      "source": {
+        "source": "github",
+        "repo": "gracefullight/stock-checker"
+      },
+      "description": "Stock data and financial metrics from Yahoo Finance API. Provides market quotes, historical data, and financial analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "financial-data",
+        "api-integration",
+        "market-research",
+        "yahoo-finance",
+        "stocks",
+        "api",
+        "data",
+        "market"
+      ]
+    },
+    {
+      "name": "molezzz-openclaw-stock-skill",
+      "source": {
+        "source": "github",
+        "repo": "molezzz/openclaw-stock-skill"
+      },
+      "description": "OpenClaw stock skill leveraging Akshare for real-time stock data retrieval and analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "financial-data",
+        "market-analysis",
+        "api-integration",
+        "stocks",
+        "akshare",
+        "data",
+        "market",
+        "finance"
+      ]
+    },
+    {
+      "name": "stanleychanh-tushare-finance-skill-for-claude-code",
+      "source": {
+        "source": "github",
+        "repo": "stanleychanh/tushare-finance-skill-for-claude-code"
+      },
+      "description": "Skill for accessing financial data and market analysis using TuShare API integration.",
+      "category": "data_analytics",
+      "tags": [
+        "finance-data",
+        "market-analysis",
+        "finance",
+        "market-data",
+        "stocks",
+        "api",
+        "tushare"
+      ]
+    },
+    {
+      "name": "succ985-openclaw-akshare-skill",
+      "source": {
+        "source": "github",
+        "repo": "succ985/openclaw-akshare-skill"
+      },
+      "description": "AI agent skill integrating AkShare financial data platform. Provides access to Chinese market data and financial information for analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "data-integration",
+        "financial-data",
+        "market-analysis",
+        "akshare",
+        "financial data",
+        "market data",
+        "china",
+        "analytics"
+      ]
+    },
+    {
+      "name": "waditu-tushare-skills",
+      "source": {
+        "source": "github",
+        "repo": "waditu-tushare/skills"
+      },
+      "description": "Skills for accessing and processing financial market data through Tushare, enabling data-driven analysis and research.",
+      "category": "data_analytics",
+      "tags": [
+        "data-finance",
+        "market-data",
+        "api-integration",
+        "tushare",
+        "financial data",
+        "market data",
+        "analysis",
+        "research"
+      ]
+    },
+    {
+      "name": "intent-solutions-io-plugins-nixtla",
+      "source": {
+        "source": "github",
+        "repo": "intent-solutions-io/plugins-nixtla"
+      },
+      "description": "Time series forecasting integrations with StatsForecast, MLForecast, and NeuralForecast for predictive analytics and data modeling.",
+      "category": "data_analytics",
+      "tags": [
+        "predictive-analytics",
+        "machine-learning",
+        "data-science",
+        "forecasting",
+        "time series",
+        "statsforecast",
+        "mlforecast",
+        "analytics"
+      ]
+    },
+    {
+      "name": "maxghenis-farness",
+      "source": {
+        "source": "github",
+        "repo": "MaxGhenis/farness"
+      },
+      "description": "Forecasting and decision-making tools by Max Ghenis for analytical modeling and strategic planning.",
+      "category": "data_analytics",
+      "tags": [
+        "analytics",
+        "forecasting",
+        "decision-support",
+        "decision-making",
+        "modeling"
+      ]
+    },
+    {
+      "name": "ekusiadadus-claude-skill-gtm-javascript",
+      "source": {
+        "source": "github",
+        "repo": "ekusiadadus/claude-skill-gtm-javascrip"
+      },
+      "description": "Claude Code skill generating ES5-compliant JavaScript for Google Tag Manager Custom HTML tags, enabling streamlined GTM implementation.",
+      "category": "data_analytics",
+      "tags": [
+        "gtm-integration",
+        "javascript-generation",
+        "tracking-tools",
+        "google-tag-manager",
+        "gtm",
+        "javascript",
+        "tracking",
+        "analytics"
+      ]
+    },
+    {
+      "name": "yizhiyanhua-ai-fireworks-tech-graph",
+      "source": {
+        "source": "github",
+        "repo": "yizhiyanhua-ai/fireworks-tech-graph"
+      },
+      "description": "Tools for building and analyzing technology relationships and dependencies. Helps visualize tech stacks and integration patterns.",
+      "category": "data_analytics",
+      "tags": [
+        "graph-analysis",
+        "tech-mapping",
+        "visualization",
+        "tech-graph",
+        "dependencies",
+        "technology-mapping",
+        "fireworks"
+      ]
+    },
+    {
+      "name": "entrinsik-org-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "entrinsik-org/claude-plugins"
+      },
+      "description": "Claude Code skills and utilities for working with Informer platform and analytics.",
+      "category": "data_analytics",
+      "tags": [
+        "informer-integration",
+        "analytics-tools",
+        "platform-specific",
+        "informer",
+        "integration",
+        "analytics",
+        "utilities",
+        "tools"
+      ]
+    },
+    {
+      "name": "gdanov-ipo-tracker-plugin",
+      "source": {
+        "source": "github",
+        "repo": "gdanov/ipo-tracker-plugin"
+      },
+      "description": "Claude Code plugin for tracking initial public offerings and generating TradingView watchlists for stock analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "finance",
+        "trading",
+        "data-tracking",
+        "ipo",
+        "watchlist",
+        "stock"
+      ]
+    },
+    {
+      "name": "axiomhq-cli",
+      "source": {
+        "source": "github",
+        "repo": "axiomhq/cl"
+      },
+      "description": "Command-line interface for Axiom serverless analytics platform enabling log querying and data exploration from the terminal.",
+      "category": "data_analytics",
+      "tags": [
+        "cli-tool",
+        "analytics-platform",
+        "log-management",
+        "cli",
+        "analytics",
+        "logs",
+        "serverless",
+        "command-line"
+      ]
+    },
+    {
+      "name": "supercent-io-skills-template-47",
+      "source": {
+        "source": "github",
+        "repo": "supercent-io/skills-template"
+      },
+      "description": "Connects BigQuery data to Looker Studio for automated dashboard creation and real-time reporting. Perfect for media planners tracking campaign metrics and budget performance.",
+      "category": "data_analytics",
+      "tags": [
+        "bi-tool",
+        "analytics",
+        "automation",
+        "looker-studio",
+        "bigquery",
+        "dashboard",
+        "reporting",
+        "data-visualization"
+      ]
+    },
+    {
+      "name": "onvoyage-ai-voyage-geo-agent",
+      "source": {
+        "source": "github",
+        "repo": "onvoyage-ai/voyage-geo-agen"
+      },
+      "description": "Comprehensive GEO analysis agent that guides users through brand research, query generation, execution, and reporting for geographic market insights.",
+      "category": "data_analytics",
+      "tags": [
+        "market-research",
+        "analytics",
+        "strategic-planning",
+        "geo-analysis",
+        "brand-analysis",
+        "reporting",
+        "strategy"
+      ]
+    },
+    {
+      "name": "enessari-metabase-ai-assistant",
+      "source": {
+        "source": "github",
+        "repo": "enessari/metabase-ai-assistan"
+      },
+      "description": "Powerful MCP server with 111+ tools for AI-driven SQL generation, dashboard automation, and enterprise BI integration with Claude, Cursor, and ChatGPT.",
+      "category": "data_analytics",
+      "tags": [
+        "business-intelligence",
+        "sql-generation",
+        "analytics",
+        "metabase",
+        "sql",
+        "dashboard",
+        "bi"
+      ]
+    },
+    {
+      "name": "maxamillion-skill-oss-project-kpi-evaluation",
+      "source": {
+        "source": "github",
+        "repo": "maxamillion/skill-oss-project-kpi-evaluation"
+      },
+      "description": "Analyzes open source projects against key performance indicators to assess health, maturity, and contribution patterns. Useful for evaluating which projects to contribute to or depend on.",
+      "category": "data_analytics",
+      "tags": [
+        "project-assessment",
+        "metrics-analysis",
+        "oss-evaluation",
+        "open-source",
+        "kpi",
+        "metrics",
+        "project-analysis",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "marimo-team-skills-4",
+      "source": {
+        "source": "github",
+        "repo": "marimo-team/skills"
+      },
+      "description": "Create reactive Python notebooks with Marimo for data science and analysis. Seamlessly integrates with Claude for collaborative development.",
+      "category": "data_analytics",
+      "tags": [
+        "data-science",
+        "notebook-environment",
+        "python-development",
+        "marimo",
+        "notebook",
+        "python",
+        "reactive"
+      ]
+    },
+    {
+      "name": "dakesan-marimo-cc",
+      "source": {
+        "source": "github",
+        "repo": "dakesan/marimo-cc"
+      },
+      "description": "Interactive reactive notebook environment for Claude Code enabling data science, visualization, and analytics workflows.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "notebooks",
+        "visualization",
+        "marimo",
+        "data-science",
+        "analytics",
+        "interactive"
+      ]
+    },
+    {
+      "name": "fiberplane-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "fiberplane/claude-code-plugins"
+      },
+      "description": "Collection of Claude Code plugins optimized for Fiberplane's observability and development workflows.",
+      "category": "data_analytics",
+      "tags": [
+        "plugin-collection",
+        "observability",
+        "plugins",
+        "code",
+        "fiberplane",
+        "development"
+      ]
+    },
+    {
+      "name": "dnvriend-ollama-deepseek-ocr-tool",
+      "source": {
+        "source": "github",
+        "repo": "dnvriend/ollama-deepseek-ocr-tool"
+      },
+      "description": "Batch document OCR processing tool using DeepSeek-OCR via Ollama for extracting text from image files.",
+      "category": "data_analytics",
+      "tags": [
+        "document-extraction",
+        "ocr",
+        "automation",
+        "document-processing",
+        "deepseek",
+        "ollama",
+        "batch-processing"
+      ]
+    },
+    {
+      "name": "yejinlei-pdf-ocr-skill",
+      "source": {
+        "source": "github",
+        "repo": "yejinlei/pdf-ocr-skill"
+      },
+      "description": "Agent skill for optical character recognition, extracting text and data from PDF documents and images.",
+      "category": "data_analytics",
+      "tags": [
+        "document-processing",
+        "text-extraction",
+        "pdf",
+        "ocr",
+        "automation"
+      ]
+    },
+    {
+      "name": "aidotnet-moyucode",
+      "source": {
+        "source": "github",
+        "repo": "aidotnet/moyucode"
+      },
+      "description": "Analytics and research skill for Bilibili video platform data. Extracts insights on content performance, audience demographics, and trends.",
+      "category": "data_analytics",
+      "tags": [
+        "platform-analytics",
+        "video-analysis",
+        "data-extraction",
+        "bilibili",
+        "analytics",
+        "video",
+        "platform",
+        "analysis"
+      ]
+    },
+    {
+      "name": "maxghenis-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "MaxGhenis/claude-plugins"
+      },
+      "description": "Claude Code plugins for research, policy analysis, and development work with specialized domain knowledge.",
+      "category": "data_analytics",
+      "tags": [
+        "research-tools",
+        "policy-analysis",
+        "research",
+        "development",
+        "data-analysis"
+      ]
+    },
+    {
+      "name": "hodgesmr-agent-fecfile",
+      "source": {
+        "source": "github",
+        "repo": "hodgesmr/agent-fecfile"
+      },
+      "description": "Plugin and agent skill for analyzing Federal Election Commission campaign finance filings. Useful for nonprofit political research and donor analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "political-data",
+        "compliance",
+        "analysis",
+        "fec",
+        "campaign-finance",
+        "election",
+        "nonprofit"
+      ]
+    },
+    {
+      "name": "emblemcompany-agent-skills-6",
+      "source": {
+        "source": "github",
+        "repo": "emblemcompany/agent-skills"
+      },
+      "description": "Monitors and reports on investment portfolios with real-time valuations, performance metrics, and asset allocation analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "portfolio-management",
+        "analytics",
+        "financial-reporting",
+        "portfolio",
+        "tracking",
+        "investments",
+        "monitoring"
+      ]
+    },
+    {
+      "name": "owid-owid-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "owid/owid-claude-plugins"
+      },
+      "description": "Claude Code plugins for accessing and integrating Our World In Data datasets and visualizations.",
+      "category": "data_analytics",
+      "tags": [
+        "data-integration",
+        "research-tools",
+        "public-data",
+        "owid",
+        "data",
+        "research",
+        "visualization",
+        "datasets"
+      ]
+    },
+    {
+      "name": "hypier-tradingview-quantitative-skills",
+      "source": {
+        "source": "github",
+        "repo": "hypier/tradingview-quantitative-skills"
+      },
+      "description": "Specialized skill for quantitative trading analysis on TradingView. Enables AI agents to create and analyze trading strategies and indicators.",
+      "category": "data_analytics",
+      "tags": [
+        "trading-analysis",
+        "quantitative",
+        "finance",
+        "tradingview",
+        "trading",
+        "indicators",
+        "strategy"
+      ]
+    },
+    {
+      "name": "tinybirdco-tinybird-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "tinybirdco/tinybird-agent-skills"
+      },
+      "description": "Query and analyze data using Tinybird real-time data platform. Enable AI agents to perform analytics operations.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "real-time-data",
+        "api-integration",
+        "tinybird",
+        "analytics",
+        "data",
+        "queries",
+        "real-time"
+      ]
+    },
+    {
+      "name": "tilmon-engineering-claude-skills",
+      "source": {
+        "source": "github",
+        "repo": "tilmon-engineering/claude-skills"
+      },
+      "description": "Plugins for structured data analysis, qualitative research, and autonomous goal tracking and pursuit.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analysis",
+        "research",
+        "automation",
+        "analytics",
+        "goals"
+      ]
+    },
+    {
+      "name": "dakesan-hiro-favorite-skills",
+      "source": {
+        "source": "github",
+        "repo": "dakesan/hiro-favorite-skills"
+      },
+      "description": "Curated plugins for scientific research, document processing, and data analysis workflows in Claude Code.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "research-tools",
+        "document-processing",
+        "research",
+        "data-analysis",
+        "scientific",
+        "skills"
+      ]
+    },
+    {
+      "name": "sanand0-scientific-research",
+      "source": {
+        "source": "github",
+        "repo": "sanand0/scientific-research"
+      },
+      "description": "Process and analyze mass spectrometry data (mzML, MGF, MSP formats) with spectral similarity metrics and metadata harmonization for metabolomics research.",
+      "category": "data_analytics",
+      "tags": [
+        "scientific-data",
+        "spectral-similarity",
+        "chemistry",
+        "mass-spectrometry",
+        "metabolomics",
+        "spectral-analysis",
+        "compound-identification",
+        "scientific-research"
+      ]
+    },
+    {
+      "name": "cliftonc-drizzle-cube",
+      "source": {
+        "source": "github",
+        "repo": "cliftonc/drizzle-cube"
+      },
+      "description": "Embeddable semantic layer and self-service analytics module built on Drizzle ORM for data exploration.",
+      "category": "data_analytics",
+      "tags": [
+        "analytics",
+        "semantic-layer",
+        "data-exploration",
+        "drizzle",
+        "orm",
+        "data"
+      ]
+    },
+    {
+      "name": "kostja94-marketing-skills-5",
+      "source": {
+        "source": "github",
+        "repo": "kostja94/marketing-skills"
+      },
+      "description": "Marketing skill for SEO insights, site performance analysis, and search optimization using Google Search Console data.",
+      "category": "data_analytics",
+      "tags": [
+        "seo",
+        "search-analytics",
+        "web-optimization",
+        "search",
+        "console",
+        "google",
+        "performance"
+      ]
+    },
+    {
+      "name": "policyengine-policyengine-claude",
+      "source": {
+        "source": "github",
+        "repo": "PolicyEngine/policyengine-claude"
+      },
+      "description": "Official plugin for tax and benefit microsimulation using PolicyEngine. Enables agents to model policy impacts and welfare analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "policy-analysis",
+        "economics",
+        "simulation",
+        "policy simulation",
+        "tax modeling",
+        "benefit analysis",
+        "microsimulation"
+      ]
+    },
+    {
+      "name": "nealcaren-social-data-analysis",
+      "source": {
+        "source": "github",
+        "repo": "nealcaren/social-data-analysis"
+      },
+      "description": "Claude Code plugins for quantitative and qualitative sociological and social research analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analysis",
+        "research-tools",
+        "social-science",
+        "sociology",
+        "research",
+        "analysis",
+        "data",
+        "social"
+      ]
+    },
+    {
+      "name": "grandcamel-splunk-assistant-skills",
+      "source": {
+        "source": "github",
+        "repo": "grandcamel/Splunk-Assistant-Skills"
+      },
+      "description": "Production-ready Claude Code skills for automating Splunk REST API operations and log analysis workflows.",
+      "category": "data_analytics",
+      "tags": [
+        "splunk-integration",
+        "api-automation",
+        "observability-tools",
+        "splunk",
+        "rest-api",
+        "automation",
+        "observability",
+        "framework"
+      ]
+    },
+    {
+      "name": "machina-sports-sports-skills",
+      "source": {
+        "source": "github",
+        "repo": "machina-sports/sports-skills"
+      },
+      "description": "Analyzes and visualizes football player and match performance data. Provides statistical insights for sports analytics and strategy.",
+      "category": "data_analytics",
+      "tags": [
+        "sports-analytics",
+        "data-analysis",
+        "football",
+        "sports",
+        "analytics",
+        "data",
+        "performance"
+      ]
+    },
+    {
+      "name": "rysweet-amplihack",
+      "source": {
+        "source": "github",
+        "repo": "rysweet/amplihack"
+      },
+      "description": "Comprehensive spreadsheet manipulation with formula support, data analysis, and visualization. Handles XLSX, CSV, TSV for analysis, creation, and modification.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "office-automation",
+        "visualization",
+        "spreadsheet",
+        "xlsx",
+        "data-analysis",
+        "formulas"
+      ]
+    },
+    {
+      "name": "richard-gyiko-data-wrangler-plugin",
+      "source": {
+        "source": "github",
+        "repo": "richard-gyiko/data-wrangler-plugin"
+      },
+      "description": "SQL analytics plugin for Claude Code supporting CSV, Parquet, JSON, Excel, and database queries using DuckDB—ideal for data exploration and analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "sql-analysis",
+        "duckdb",
+        "sql",
+        "csv",
+        "analytics",
+        "data-analysis",
+        "parquet"
+      ]
+    },
+    {
+      "name": "posit-dev-skills",
+      "source": {
+        "source": "github",
+        "repo": "posit-dev/skills"
+      },
+      "description": "Professional skills collection from Posit for data science, analytics, and R/Python workflows. Extends Claude capabilities for statistical and data analysis tasks.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analytics",
+        "statistical-computing",
+        "rstats",
+        "data-science",
+        "analytics",
+        "posit",
+        "r-language",
+        "python"
+      ]
+    },
+    {
+      "name": "sanyuan0704-sanyuan-skills-1",
+      "source": {
+        "source": "github",
+        "repo": "sanyuan0704/sanyuan-skills"
+      },
+      "description": "Statistical analysis and data visualization toolkit for engineers and analysts to explore patterns and generate insights from complex datasets.",
+      "category": "data_analytics",
+      "tags": [
+        "data-analysis",
+        "visualization",
+        "statistics",
+        "sigma",
+        "analysis",
+        "data science"
+      ]
+    },
+    {
+      "name": "agentbay-ai-agentbay-skills",
+      "source": {
+        "source": "github",
+        "repo": "agentbay-ai/agentbay-skills"
+      },
+      "description": "Agent skill for monitoring stock performance and market data. Provides real-time tracking and portfolio insights.",
+      "category": "data_analytics",
+      "tags": [
+        "finance",
+        "market-monitoring",
+        "agent-skill",
+        "stock",
+        "watcher",
+        "market",
+        "portfolio"
+      ]
+    },
+    {
+      "name": "chjm-ai-stock-monitor-skill",
+      "source": {
+        "source": "github",
+        "repo": "chjm-ai/stock-monitor-skill"
+      },
+      "description": "Agent skill for real-time stock monitoring and market alerts. Tracks equities and notifies on price movements or thresholds.",
+      "category": "data_analytics",
+      "tags": [
+        "finance",
+        "market-data",
+        "monitoring",
+        "stock",
+        "monitor",
+        "market",
+        "alert"
+      ]
+    },
+    {
+      "name": "akkomar-mozdata-claude-plugin",
+      "source": {
+        "source": "github",
+        "repo": "akkomar/mozdata-claude-plugin"
+      },
+      "description": "Claude Code plugin for querying and analyzing Mozilla telemetry and data sources.",
+      "category": "data_analytics",
+      "tags": [
+        "data-integration",
+        "analytics-tool",
+        "mozilla",
+        "telemetry",
+        "data-analysis",
+        "analytics"
+      ]
+    },
+    {
+      "name": "mvanhorn-last30days-skill",
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill"
+      },
+      "description": "Time-based analysis skill for extracting and reviewing recent data and changes. Useful for trend analysis and recent activity summaries.",
+      "category": "data_analytics",
+      "tags": [
+        "time-analysis",
+        "data-filtering",
+        "trends",
+        "recent-data",
+        "activity",
+        "summary"
+      ]
+    },
+    {
+      "name": "tuannvm-mcp-trino",
+      "source": {
+        "source": "github",
+        "repo": "tuannvm/mcp-trino"
+      },
+      "description": "High-performance MCP server for Trino distributed SQL queries implemented in Go.",
+      "category": "data_analytics",
+      "tags": [
+        "sql-analytics",
+        "distributed-query",
+        "data-warehouse",
+        "trino",
+        "sql",
+        "distributed",
+        "query",
+        "analytics"
+      ]
+    },
+    {
+      "name": "antvis-chart-visualization-skills",
+      "source": {
+        "source": "github",
+        "repo": "antvis/chart-visualization-skills"
+      },
+      "description": "AntV visualization skills for transforming data into clear, interactive charts and graphs for data-driven insights.",
+      "category": "data_analytics",
+      "tags": [
+        "data-visualization",
+        "charting",
+        "analytics",
+        "visualization",
+        "charts",
+        "data",
+        "graphics"
+      ]
+    },
+    {
+      "name": "chrismcgraw60-parallel-plot",
+      "source": {
+        "source": "github",
+        "repo": "chrismcgraw60/parallel_plo"
+      },
+      "description": "Vue3 wrapper component for parallel plot visualization and data analysis.",
+      "category": "data_analytics",
+      "tags": [
+        "data-visualization",
+        "vue-component",
+        "charting",
+        "vue3",
+        "visualization",
+        "parallel-plot",
+        "component",
+        "data"
+      ]
+    }
+  ]
+}
